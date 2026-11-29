@@ -4,6 +4,20 @@
   "reviews": [
     {
       "platform": "Google",
+      "id": "google:Mary Fergus:1795942790",
+      "author": "Mary Fergus",
+      "rating": 5,
+      "title": "",
+      "text": "",
+      "published": "2026-11-29T08:59:50+00:00",
+      "date": "2026-11-29",
+      "url": "https://www.google.com/maps/contrib/116459942760693241198/reviews",
+      "rating_icon": "",
+      "owner_response": false,
+      "first_seen": "2026-11-29T14:46:05.727137+00:00"
+    },
+    {
+      "platform": "Google",
       "id": "google:Kevin Collins:1795626439",
       "author": "Kevin Collins",
       "rating": 5,
@@ -1272,8 +1286,8 @@
     },
     "Google": {
       "rating": 4.7,
-      "count": 168,
-      "fetched": "2026-11-29T04:41:32.305376+00:00"
+      "count": 169,
+      "fetched": "2026-11-29T14:46:05.867785+00:00"
     }
   }
 }
