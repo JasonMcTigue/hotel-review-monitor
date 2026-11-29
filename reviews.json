@@ -4,6 +4,62 @@
   "reviews": [
     {
       "platform": "Google",
+      "id": "google:Rebecca McDonald:1795987564",
+      "author": "Rebecca McDonald",
+      "rating": 5,
+      "title": "",
+      "text": "Just home from a fantastic stay at The Grace. Staff are so welcoming and helpful. Had dinner in the restaurant, food was 10/10. Service was exceptional. Also used the pool facilities and had a massage in the spa, both fantastic. Lilly was my therapist and is a credit to the place. The way she explained the products she was going to use and then the actual massage, she has such enthusiasm and clearly loves what she does and is brilliant at it. Couldn’t recommend her enough!\nWe will definitely be back to stay in The Grace in the future.",
+      "published": "2026-11-29T21:26:04+00:00",
+      "date": "2026-11-29",
+      "url": "https://www.google.com/maps/contrib/103092393092506072901/reviews",
+      "rating_icon": "",
+      "owner_response": false,
+      "first_seen": "2026-11-29T23:30:48.439287+00:00"
+    },
+    {
+      "platform": "Google",
+      "id": "google:Dylan Dooley:1795982922",
+      "author": "Dylan Dooley",
+      "rating": 5,
+      "title": "",
+      "text": "",
+      "published": "2026-11-29T20:08:42+00:00",
+      "date": "2026-11-29",
+      "url": "https://www.google.com/maps/contrib/102165853457198850153/reviews",
+      "rating_icon": "",
+      "owner_response": false,
+      "first_seen": "2026-11-29T23:30:48.439287+00:00"
+    },
+    {
+      "platform": "Google",
+      "id": "google:Yan Olzanecki:1795976054",
+      "author": "Yan Olzanecki",
+      "rating": 5,
+      "title": "",
+      "text": "Hotels is amazing, we were treated really well and the restaurant black sheep is incredible, the staff specifically were great, the food is one of the best I've eaten in a hotel in ireland.",
+      "published": "2026-11-29T18:14:14+00:00",
+      "date": "2026-11-29",
+      "url": "https://www.google.com/maps/contrib/107086373881527184628/reviews",
+      "rating_icon": "",
+      "owner_response": false,
+      "first_seen": "2026-11-29T23:30:48.439287+00:00"
+    },
+    {
+      "platform": "Google",
+      "id": "google:fiona ryan:1795968226",
+      "author": "fiona ryan",
+      "rating": 5,
+      "title": "",
+      "text": "Just met family for coffee...but the whole feel of the place was fab...even booked dinner for christmas.",
+      "published": "2026-11-29T16:03:46+00:00",
+      "date": "2026-11-29",
+      "url": "https://www.google.com/maps/contrib/106769716231842151035/reviews",
+      "rating_icon": "",
+      "owner_response": false,
+      "first_seen": "2026-11-29T23:30:48.439287+00:00"
+    },
+    {
+      "platform": "Google",
       "id": "google:Mary Fergus:1795942790",
       "author": "Mary Fergus",
       "rating": 5,
@@ -1286,8 +1342,8 @@
     },
     "Google": {
       "rating": 4.7,
-      "count": 169,
-      "fetched": "2026-11-29T14:46:05.867785+00:00"
+      "count": 173,
+      "fetched": "2026-11-29T23:30:48.706911+00:00"
     }
   }
 }
