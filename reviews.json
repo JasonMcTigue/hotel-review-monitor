@@ -4,6 +4,34 @@
   "reviews": [
     {
       "platform": "Google",
+      "id": "google:patrick boyle:1796040052",
+      "author": "patrick boyle",
+      "rating": 5,
+      "title": "",
+      "text": "",
+      "published": "2026-11-30T12:00:52+00:00",
+      "date": "2026-11-30",
+      "url": "https://www.google.com/maps/contrib/107660106292151197683/reviews",
+      "rating_icon": "",
+      "owner_response": false,
+      "first_seen": "2026-11-30T17:50:21.446901+00:00"
+    },
+    {
+      "platform": "Google",
+      "id": "google:Fernanda Pieretti:1796037004",
+      "author": "Fernanda Pieretti",
+      "rating": 5,
+      "title": "",
+      "text": "I’ve been there for a short weekend getaway, service, rooms and food were exceptional, especially the 5 course dinner with their delicious Guinness bread as a starter.",
+      "published": "2026-11-30T11:10:04+00:00",
+      "date": "2026-11-30",
+      "url": "https://www.google.com/maps/contrib/109999422043057871138/reviews",
+      "rating_icon": "",
+      "owner_response": false,
+      "first_seen": "2026-11-30T17:50:21.446901+00:00"
+    },
+    {
+      "platform": "Google",
       "id": "google:Rebecca McDonald:1795987564",
       "author": "Rebecca McDonald",
       "rating": 5,
@@ -1342,8 +1370,8 @@
     },
     "Google": {
       "rating": 4.7,
-      "count": 173,
-      "fetched": "2026-11-30T05:14:00.408240+00:00"
+      "count": 175,
+      "fetched": "2026-11-30T17:50:21.682962+00:00"
     }
   }
 }
