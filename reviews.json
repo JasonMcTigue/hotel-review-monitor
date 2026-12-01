@@ -101,6 +101,20 @@
       "first_seen": "2026-11-29T14:46:05.727137+00:00"
     },
     {
+      "platform": "TripAdvisor",
+      "id": "1087028534",
+      "author": "noeleenclancykelly",
+      "rating": 5,
+      "title": "Exceptional hotel",
+      "text": "We had a lovely time in the grace. The staff were very professional and welcoming and attentive . Great choice of Breakfast with everything from the beautiful \n\n\n\nbrown bread to amazing scones and croissants to delightful egg dishes and various meats and cheeses. Definitely will return for the French toast! We loved the decor and ambience of both the restaurant and bar and the food was outstanding.  5 stars all the way. It was lovely to meet Ciaran ( general manager again) and his attention to detail can be seen throughout the hotel. As always Ciaran was so welcoming and generous.\n\n\n\n\n\n. We so look forward and can’t wait to our next stay!",
+      "published": "2026-11-28T14:55:15.826Z",
+      "date": "2026-11-28",
+      "url": "https://www.tripadvisor.com/ShowUserReviews-g186627-d34251217-r1087028534-The_Grace_Westport_Estate-Westport_County_Mayo_Western_Ireland.html",
+      "rating_icon": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+      "owner_response": false,
+      "first_seen": "2026-12-01T08:10:26.371638+00:00"
+    },
+    {
       "platform": "Google",
       "id": "google:Kevin Collins:1795626439",
       "author": "Kevin Collins",
@@ -1371,7 +1385,7 @@
     "Google": {
       "rating": 4.7,
       "count": 175,
-      "fetched": "2026-11-30T17:50:21.682962+00:00"
+      "fetched": "2026-12-01T08:10:26.371608+00:00"
     }
   }
 }
