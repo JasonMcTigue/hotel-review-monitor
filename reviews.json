@@ -4,6 +4,34 @@
   "reviews": [
     {
       "platform": "Google",
+      "id": "google:Christopher Sheehan:1796288770",
+      "author": "Christopher Sheehan",
+      "rating": 4,
+      "title": "",
+      "text": "Very nice modern hotel",
+      "published": "2026-12-03T09:06:10+00:00",
+      "date": "2026-12-03",
+      "url": "https://www.google.com/maps/contrib/106056431018752373308/reviews",
+      "rating_icon": "",
+      "owner_response": false,
+      "first_seen": "2026-12-03T14:10:26.749355+00:00"
+    },
+    {
+      "platform": "Google",
+      "id": "google:Eamonn Moloney:1796205653",
+      "author": "Eamonn Moloney",
+      "rating": 5,
+      "title": "",
+      "text": "Exceptional Hotel. The staff were extremely helpful and friendly and the food was the best part of the experience",
+      "published": "2026-12-02T10:00:53+00:00",
+      "date": "2026-12-02",
+      "url": "https://www.google.com/maps/contrib/109217760154341525192/reviews",
+      "rating_icon": "",
+      "owner_response": false,
+      "first_seen": "2026-12-03T14:10:26.749355+00:00"
+    },
+    {
+      "platform": "Google",
       "id": "google:patrick boyle:1796040052",
       "author": "patrick boyle",
       "rating": 5,
@@ -1398,8 +1426,8 @@
     },
     "Google": {
       "rating": 4.7,
-      "count": 175,
-      "fetched": "2026-12-02T09:47:57.816396+00:00"
+      "count": 177,
+      "fetched": "2026-12-03T14:10:26.890789+00:00"
     }
   }
 }
