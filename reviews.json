@@ -3,6 +3,20 @@
   "google_place_id": "ChIJRSMLtd5lWUgR1ZANfvIm4Dg",
   "reviews": [
     {
+      "platform": "TripAdvisor",
+      "id": "1087686613",
+      "author": "NorthStar598501",
+      "rating": 5,
+      "title": "Memorable (for the right reasons)",
+      "text": "We stayed stayed 3 nights from November 27th as 2 couples. Having stayed at the Hotel many many times previously before its renovation, we were somewhat apprehensive that it would not live up to its previous expectations and memories. We need not have worried. Hotel and Staff exceeded our expectations. Food was excellent in the Black Sheep and Kellys Bar was a great spot to relax and unwind. A special thanks to Mary who remembered us from previous visits and huge congratulations to the Management who have put together such a welcoming and conscientious Team. Everyone was great and we will be returning. Kind Regards Mike",
+      "published": "2026-12-04T13:04:14.114Z",
+      "date": "2026-12-04",
+      "url": "",
+      "rating_icon": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+      "owner_response": false,
+      "first_seen": "2026-12-05T14:55:20.929892+00:00"
+    },
+    {
       "platform": "Google",
       "id": "google:Christopher Sheehan:1796288770",
       "author": "Christopher Sheehan",
@@ -1427,7 +1441,7 @@
     "Google": {
       "rating": 4.7,
       "count": 177,
-      "fetched": "2026-12-05T05:17:08.815791+00:00"
+      "fetched": "2026-12-05T14:55:20.929845+00:00"
     }
   }
 }
