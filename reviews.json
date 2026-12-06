@@ -3,6 +3,20 @@
   "google_place_id": "ChIJRSMLtd5lWUgR1ZANfvIm4Dg",
   "reviews": [
     {
+      "platform": "Google",
+      "id": "google:John Shaughnessy:1796581061",
+      "author": "John Shaughnessy",
+      "rating": 5,
+      "title": "",
+      "text": "",
+      "published": "2026-12-06T18:17:41+00:00",
+      "date": "2026-12-06",
+      "url": "https://www.google.com/maps/contrib/108330619648795087974/reviews",
+      "rating_icon": "",
+      "owner_response": false,
+      "first_seen": "2026-12-06T23:45:14.983149+00:00"
+    },
+    {
       "platform": "TripAdvisor",
       "id": "1087686613",
       "author": "NorthStar598501",
@@ -1440,8 +1454,8 @@
     },
     "Google": {
       "rating": 4.7,
-      "count": 177,
-      "fetched": "2026-12-06T14:54:00.667589+00:00"
+      "count": 178,
+      "fetched": "2026-12-06T23:45:15.115554+00:00"
     }
   }
 }
