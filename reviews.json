@@ -4,6 +4,20 @@
   "reviews": [
     {
       "platform": "Google",
+      "id": "google:Justin Whyte:1796636328",
+      "author": "Justin Whyte",
+      "rating": 5,
+      "title": "",
+      "text": "Excellent hotel,  luxury and comfort from the moment you enter.  Staff are very friendly and helpful.  Rooms are spacious and very very comfortable, with great facilities. Black sheep restaurant is stunning, amazing service and delicious food packed with amazing flavours. Will definitely be back.",
+      "published": "2026-12-07T09:38:48+00:00",
+      "date": "2026-12-07",
+      "url": "https://www.google.com/maps/contrib/107844901723985132574/reviews",
+      "rating_icon": "",
+      "owner_response": false,
+      "first_seen": "2026-12-07T17:55:06.407626+00:00"
+    },
+    {
+      "platform": "Google",
       "id": "google:John Shaughnessy:1796581061",
       "author": "John Shaughnessy",
       "rating": 5,
@@ -1454,8 +1468,8 @@
     },
     "Google": {
       "rating": 4.7,
-      "count": 178,
-      "fetched": "2026-12-07T05:17:05.273086+00:00"
+      "count": 179,
+      "fetched": "2026-12-07T17:55:06.600887+00:00"
     }
   }
 }
