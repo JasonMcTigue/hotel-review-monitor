@@ -4,6 +4,20 @@
   "reviews": [
     {
       "platform": "Google",
+      "id": "google:John Egan:1796720662",
+      "author": "John Egan",
+      "rating": 5,
+      "title": "",
+      "text": "We couldn't have asked for a better venue or team for our wedding. The Grace is a stunning venue, the food was fantastic and the atmosphere was incredible.\n\nA huge thank you to Lauren and all the staff, who went above and beyond to make sure everything ran seamlessly. Nothing was ever too much trouble, and we were able to relax and enjoy every minute knowing everything was in safe hands.\n\nOur guests haven't stopped talking about the venue. We couldn't recommend The Grace highly enough!\nJohn & Róisín",
+      "published": "2026-12-08T09:04:22+00:00",
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/contrib/106693185925782089444/reviews",
+      "rating_icon": "",
+      "owner_response": false,
+      "first_seen": "2026-12-08T17:28:28.532796+00:00"
+    },
+    {
+      "platform": "Google",
       "id": "google:Justin Whyte:1796636328",
       "author": "Justin Whyte",
       "rating": 5,
@@ -1468,8 +1482,8 @@
     },
     "Google": {
       "rating": 4.7,
-      "count": 179,
-      "fetched": "2026-12-08T05:55:20.775169+00:00"
+      "count": 180,
+      "fetched": "2026-12-08T17:28:28.738318+00:00"
     }
   }
 }
