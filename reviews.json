@@ -4,6 +4,20 @@
   "reviews": [
     {
       "platform": "Google",
+      "id": "google:Eskerne Falcón Aranceta:1796817093",
+      "author": "Eskerne Falcón Aranceta",
+      "rating": 5,
+      "title": "",
+      "text": "We had such a lovely stay at The Grace in Westport. The hotel feels brand new, and everything was spotlessly clean. We loved the spa, especially the jacuzzi and sauna. What we’ll remember most, though, is how warmly everyone looked after us.\n\nA special thank you to María, to Javier and Damika for such a warm welcome at breakfast, and to the two Portuguese brothers who looked after us in the restaurant and bar. Beatriz Martins and Mary at reception were lovely, as was Dylan, the concierge. We’d also like to thank the two team members we met at the gym and the housekeeping staff, who were a pleasure to chat with.\n\nEveryone was so approachable, and the care we received was exceptional. When we come back to Westport, we’ll be staying at The Grace again. Thank you all for making us feel so at home!",
+      "published": "2026-12-09T11:51:33+00:00",
+      "date": "2026-12-09",
+      "url": "https://www.google.com/maps/contrib/115051800547508054080/reviews",
+      "rating_icon": "",
+      "owner_response": false,
+      "first_seen": "2026-12-09T19:43:03.750185+00:00"
+    },
+    {
+      "platform": "Google",
       "id": "google:John Egan:1796720662",
       "author": "John Egan",
       "rating": 5,
@@ -1482,8 +1496,8 @@
     },
     "Google": {
       "rating": 4.7,
-      "count": 180,
-      "fetched": "2026-12-09T03:04:08.935528+00:00"
+      "count": 181,
+      "fetched": "2026-12-09T19:43:03.895247+00:00"
     }
   }
 }
