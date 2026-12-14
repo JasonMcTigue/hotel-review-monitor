@@ -18,6 +18,20 @@
     },
     {
       "platform": "TripAdvisor",
+      "id": "1088709067",
+      "author": "ellardea",
+      "rating": 4,
+      "title": "Warm & cozy hotel",
+      "text": "The Grace location is 5 minute walk from the town of Westport. Go to the back of the hotel  (deliveries carpark) where you will see a bridge that brings you directly into the town via a short forest walkway.\nReception is small but cozy. Check in wasn’t great as staff were all preoccupied by a wedding held in the hotel. \nRoom was spacious, clean and relaxed vibes. Our room had a balcony, no lock on balcony door. Very spacious balcony with two chairs and a table. Bathroom was very small but had a great shower. Small fridge in room with complementary still water. Bed was huge and very comfortable. Soft robes and slippers in room. Rooms were quite and noice levels good.\nBreakfast was really great. Good quality food. Great selection. \nThe black sheep restaurant is stunning..will be back.\nBar area in other restaurant is busy but lots of seating options. Cozy and rich decor. Only issue would be the cocktails. A better mixologist is definitely required🍸.\nExisting cocktails are not up to today’",
+      "published": "2026-12-13T14:08:21.139Z",
+      "date": "2026-12-13",
+      "url": "",
+      "rating_icon": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+      "owner_response": false,
+      "first_seen": "2026-12-14T23:56:09.578381+00:00"
+    },
+    {
+      "platform": "TripAdvisor",
       "id": "1088309062",
       "author": "E9015SAlouiset",
       "rating": 5,
@@ -1539,7 +1553,7 @@
     "Google": {
       "rating": 4.7,
       "count": 182,
-      "fetched": "2026-12-14T02:56:58.158669+00:00"
+      "fetched": "2026-12-14T23:56:09.578335+00:00"
     }
   }
 }
