@@ -3,6 +3,20 @@
   "google_place_id": "ChIJRSMLtd5lWUgR1ZANfvIm4Dg",
   "reviews": [
     {
+      "platform": "Google",
+      "id": "google:Tina Grealish:1797200255",
+      "author": "Tina Grealish",
+      "rating": 5,
+      "title": "",
+      "text": "We had a magical experience visiting Santa in Westport House, Santa was the best iv seen, the elves were incredible, shout out to Ferg, or the GOAT as my kids 9&11yrs described him. The hotel is new, it was stunning, the views were fab, dinner & wine in The Black Sheep was simply outstanding, such a treat, staff were so friendly through out the hotel, Dave ur a top guy! The room, coffee, shower, robes, beds so comfy and the most delicious buffet breakfast iv had, so much choice, still plentyful, hot and fresh at 11am, couldn't fault it! Oh the pool, jacuzzi, sauna... Didn't want to leave. Overall the full experience is great value for money, kids want to go back and stay much longer, we have seen a lot of Santas, without doubt the best experience, go late for lights 4pm onwards, gorgeous train ride around, nothing to fault! 10/10.  👏👏",
+      "published": "2026-12-13T22:17:35+00:00",
+      "date": "2026-12-13",
+      "url": "https://www.google.com/maps/contrib/106460107811500444155/reviews",
+      "rating_icon": "",
+      "owner_response": false,
+      "first_seen": "2026-12-14T02:56:57.837183+00:00"
+    },
+    {
       "platform": "TripAdvisor",
       "id": "1088309062",
       "author": "E9015SAlouiset",
@@ -1524,8 +1538,8 @@
     },
     "Google": {
       "rating": 4.7,
-      "count": 181,
-      "fetched": "2026-12-13T10:53:17.243146+00:00"
+      "count": 182,
+      "fetched": "2026-12-14T02:56:58.158669+00:00"
     }
   }
 }
