@@ -3,6 +3,20 @@
   "google_place_id": "ChIJRSMLtd5lWUgR1ZANfvIm4Dg",
   "reviews": [
     {
+      "platform": "Google",
+      "id": "google:Nuala Maria Delaney Whelan:1797508861",
+      "author": "Nuala Maria Delaney Whelan",
+      "rating": 5,
+      "title": "",
+      "text": "This my 3rd visit to The Grace. Each visit has gotten better so I will definitely be back. The best thing about this little oasis from day one has been the care and attention you receive from every single staff member. A huge credit to the management team. This visit I was lucky enough to eat in the Black Sheep restaurant - dont miss it the food is wonderful. All in all my little piece of heaven in Westport- till the next time",
+      "published": "2026-12-17T12:01:01+00:00",
+      "date": "2026-12-17",
+      "url": "https://www.google.com/maps/contrib/109526044730334598949/reviews",
+      "rating_icon": "",
+      "owner_response": false,
+      "first_seen": "2026-12-18T03:16:25.277648+00:00"
+    },
+    {
       "platform": "TripAdvisor",
       "id": "1088856976",
       "author": "Tino086",
@@ -1567,7 +1581,7 @@
     "Google": {
       "rating": 4.7,
       "count": 183,
-      "fetched": "2026-12-17T21:37:42.729421+00:00"
+      "fetched": "2026-12-18T03:16:25.522745+00:00"
     }
   }
 }
