@@ -4,6 +4,20 @@
   "reviews": [
     {
       "platform": "Google",
+      "id": "google:Katie Hyland:1797775528",
+      "author": "Katie Hyland",
+      "rating": 5,
+      "title": "",
+      "text": "We ate here this weekend and had a great experience. The food was excellent, the decor was lovely and the staff were fantastic. Would definitely recommend!",
+      "published": "2026-12-20T14:05:28+00:00",
+      "date": "2026-12-20",
+      "url": "https://www.google.com/maps/contrib/107821599892949784422/reviews",
+      "rating_icon": "",
+      "owner_response": false,
+      "first_seen": "2026-12-20T16:31:56.532618+00:00"
+    },
+    {
+      "platform": "Google",
       "id": "google:Nuala Maria Delaney Whelan:1797508861",
       "author": "Nuala Maria Delaney Whelan",
       "rating": 5,
@@ -1580,8 +1594,8 @@
     },
     "Google": {
       "rating": 4.7,
-      "count": 183,
-      "fetched": "2026-12-20T11:24:12.425039+00:00"
+      "count": 184,
+      "fetched": "2026-12-20T16:31:56.701370+00:00"
     }
   }
 }
