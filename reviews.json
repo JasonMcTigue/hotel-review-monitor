@@ -17,6 +17,20 @@
       "first_seen": "2026-12-20T16:31:56.532618+00:00"
     },
     {
+      "platform": "TripAdvisor",
+      "id": "1089415872",
+      "author": "elainebK8005ZV",
+      "rating": 2,
+      "title": "Food",
+      "text": "Food is poor quality especially the breakfast, undercooked sausages , no beans,  cold tea, bad coffee, service was disjointed, poor quality and badly cooked beef for dinner , staff were trying to be helpful but there a lack of organisation",
+      "published": "2026-12-20T08:21:03.168Z",
+      "date": "2026-12-20",
+      "url": "",
+      "rating_icon": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/2.0-70260-4.png",
+      "owner_response": false,
+      "first_seen": "2026-12-21T13:50:50.230222+00:00"
+    },
+    {
       "platform": "Google",
       "id": "google:Nuala Maria Delaney Whelan:1797508861",
       "author": "Nuala Maria Delaney Whelan",
@@ -1595,7 +1609,7 @@
     "Google": {
       "rating": 4.7,
       "count": 184,
-      "fetched": "2026-12-21T03:12:33.410277+00:00"
+      "fetched": "2026-12-21T13:50:50.230171+00:00"
     }
   }
 }
