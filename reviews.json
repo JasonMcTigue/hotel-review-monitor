@@ -4,6 +4,34 @@
   "reviews": [
     {
       "platform": "Google",
+      "id": "google:Mary Carey:1798655816",
+      "author": "Mary Carey",
+      "rating": 5,
+      "title": "",
+      "text": "Just home from the spa at the Grace hotel. Omg, it was the best facial and shoulder massage ever. Kate did my facial and massage and she was absolutely brilliant, obviously loves her work and puts her heart into it. I have to say it was my best spa experience ever. All the staff were so friendly and accommodating. I was joined by my daughter Emma who treated me to a great day out. Thank you again girls especially Kate. Can't wait to return.",
+      "published": "2026-12-30T18:36:56+00:00",
+      "date": "2026-12-30",
+      "url": "https://www.google.com/maps/contrib/106039988977933138347/reviews",
+      "rating_icon": "",
+      "owner_response": false,
+      "first_seen": "2026-12-30T23:06:12.779979+00:00"
+    },
+    {
+      "platform": "TripAdvisor",
+      "id": "1090375578",
+      "author": "fionacannonc",
+      "rating": 5,
+      "title": "Fabulous from start to finish",
+      "text": "We had a fabulous one night stay at the Grace , from start to finish it was great,the man on reception was very friendly and efficient,the bedroom was beautiful and had a balcony,Kelly's restaurant staff were great also very good service and the food was beautiful, can't wait to return thank you to all the staff for making us feel so welcome",
+      "published": "2026-12-29T08:03:22.612Z",
+      "date": "2026-12-29",
+      "url": "",
+      "rating_icon": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+      "owner_response": false,
+      "first_seen": "2026-12-30T23:06:12.939452+00:00"
+    },
+    {
+      "platform": "Google",
       "id": "google:Katie Hyland:1797775528",
       "author": "Katie Hyland",
       "rating": 5,
@@ -1608,8 +1636,8 @@
     },
     "Google": {
       "rating": 4.7,
-      "count": 183,
-      "fetched": "2026-12-30T13:25:58.083048+00:00"
+      "count": 184,
+      "fetched": "2026-12-30T23:06:12.939401+00:00"
     }
   }
 }
