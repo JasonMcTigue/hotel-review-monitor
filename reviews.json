@@ -4,6 +4,20 @@
   "reviews": [
     {
       "platform": "Google",
+      "id": "google:Adrieanne Mulleneaux:1798740936",
+      "author": "Adrieanne Mulleneaux",
+      "rating": 5,
+      "title": "",
+      "text": "We had the most extraordinary stay at The Grace Hotel in Westport, Ireland, from December 9–17, and I cannot say enough wonderful things about this truly exceptional property and the people who make it so special. From the moment we arrived until the moment we departed, every aspect of our experience was absolutely first-class. This is the kind of hotel that makes you feel not just welcomed, but genuinely cared for.\n\nThe service was nothing short of spectacular. Oisin and Michelle at reception were absolutely fantastic — warm, gracious, welcoming, and always willing to go above and beyond to make sure everything was perfect. Dylan, who took such wonderful care of us at the door and as concierge, was equally outstanding. His kindness, attentiveness, and genuine hospitality made such a lasting impression.\n\nThe bar was another highlight of our stay. Guillermo and Joao were phenomenal bartenders who brought such warmth, personality, and expertise to every interaction. They made each visit ",
+      "published": "2026-12-31T18:15:36+00:00",
+      "date": "2026-12-31",
+      "url": "https://www.google.com/maps/contrib/108607753837665216731/reviews",
+      "rating_icon": "",
+      "owner_response": false,
+      "first_seen": "2026-12-31T22:58:17.059974+00:00"
+    },
+    {
+      "platform": "Google",
       "id": "google:John Richardson:1798675759",
       "author": "John Richardson",
       "rating": 5,
@@ -1650,8 +1664,8 @@
     },
     "Google": {
       "rating": 4.7,
-      "count": 185,
-      "fetched": "2026-12-31T13:41:03.413623+00:00"
+      "count": 186,
+      "fetched": "2026-12-31T22:58:17.188703+00:00"
     }
   }
 }
