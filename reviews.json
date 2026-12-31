@@ -4,6 +4,20 @@
   "reviews": [
     {
       "platform": "Google",
+      "id": "google:John Richardson:1798675759",
+      "author": "John Richardson",
+      "rating": 5,
+      "title": "",
+      "text": "We stayed three nights for a very memorable wedding. What a wonderful hotel. The welcome was warm and friendly and thereafter all was clean, fresh and professional.\nLovely rooms and room service, and the wedding meal was exceptional.\nRecommended.\n(One small suggestion would be to freshen up the breakfast bacon - otherwise breakfast was superb!)\nMany thanks to the team for making the wedding and our stay so good.",
+      "published": "2026-12-31T00:09:19+00:00",
+      "date": "2026-12-31",
+      "url": "https://www.google.com/maps/contrib/102287497884265492411/reviews",
+      "rating_icon": "",
+      "owner_response": false,
+      "first_seen": "2026-12-31T04:24:09.474099+00:00"
+    },
+    {
+      "platform": "Google",
       "id": "google:Mary Carey:1798655816",
       "author": "Mary Carey",
       "rating": 5,
@@ -1636,8 +1650,8 @@
     },
     "Google": {
       "rating": 4.7,
-      "count": 184,
-      "fetched": "2026-12-30T23:06:12.939401+00:00"
+      "count": 185,
+      "fetched": "2026-12-31T04:24:09.693958+00:00"
     }
   }
 }
