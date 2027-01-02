@@ -1658,9 +1658,9 @@
   "scores": {
     "TripAdvisor": {
       "rating": 4.6,
-      "count": 155,
+      "count": 157,
       "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
-      "fetched": "2027-01-01T16:11:42.102983+00:00"
+      "fetched": "2027-01-02T14:55:21.358884+00:00"
     },
     "Google": {
       "rating": 4.7,
